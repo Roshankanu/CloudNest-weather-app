@@ -36,7 +36,7 @@ export default function SearchBox({
             value={city}
             onChange={(e) => setCity(e.target.value)}
             aria-label="City name"
-          />se
+          />
           <button className="search-btn" type="submit" disabled={loading}>
             {loading ? "..." : "Search"}
           </button>
